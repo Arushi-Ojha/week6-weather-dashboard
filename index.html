@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lady Whistledown's Weather Society</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="parchment-container">
+        <header>
+            <h1 class="society-title">Lady Whistledown's <br> Weather Society</h1>
+            <p class="subtitle">The only forecast that matters.</p>
+        </header>
+
+        <main>
+            <section class="search-promenade">
+                <div class="search-box">
+                    <input type="text" id="city-input" placeholder="Inquire of a township (e.g., London)...">
+                    <button id="search-btn">Inquire</button>
+                </div>
+                <div id="error-msg" class="hidden">Scandal! That location cannot be found.</div>
+            </section>
+
+            <section id="current-weather" class="weather-card hidden">
+                <h2 id="city-name">London</h2>
+                <p id="date" class="date-text">Social Season, 1813</p>
+                
+                <div class="weather-details">
+                    <div class="main-temp">
+                        <img id="weather-icon" src="" alt="Weather Icon">
+                        <span id="temperature">15°C</span>
+                    </div>
+                    <p id="description" class="weather-desc">Light Rain</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="label">Humidity</span>
+                        <span id="humidity">82%</span>
+                    </div>
+                    <div class="stat">
+                        <span class="label">Wind Speed</span>
+                        <span id="wind">3 m/s</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="forecast-section" class="hidden">
+                <h3 class="section-header">The Week's Outlook</h3>
+                <div id="forecast-grid" class="forecast-container">
+                    </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Dearest Reader, do dress accordingly.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

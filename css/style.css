@@ -1,0 +1,165 @@
+:root {
+    --wisteria: #BFAFCC;
+    --wedgewood-blue: #7B9FBF;
+    --regency-gold: #D4AF37;
+    --cream: #FDFBF7;
+    --ink: #2C2C2C;
+    --font-script: 'Great Vibes', cursive;
+    --font-serif: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: #E6E0EC;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23BFAFCC' fill-opacity='0.2'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    font-family: var(--font-body);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.parchment-container {
+    background-color: var(--cream);
+    max-width: 600px;
+    width: 100%;
+    padding: 2rem;
+    border: 8px double var(--wisteria);
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Header */
+header { text-align: center; margin-bottom: 2rem; }
+
+.society-title {
+    font-family: var(--font-serif);
+    color: var(--wedgewood-blue);
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-family: var(--font-script);
+    font-size: 1.5rem;
+    color: var(--regency-gold);
+    margin-top: 5px;
+}
+
+/* Search Box */
+.search-promenade {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    border-bottom: 2px solid var(--wisteria);
+    padding-bottom: 10px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--ink);
+    outline: none;
+}
+
+button {
+    background-color: var(--wedgewood-blue);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    font-family: var(--font-serif);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover { background-color: var(--wisteria); }
+
+/* Error Message */
+.hidden { display: none !important; }
+#error-msg {
+    color: #a00;
+    font-family: var(--font-serif);
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Weather Card */
+.weather-card {
+    text-align: center;
+    border: 1px solid var(--wisteria);
+    padding: 1.5rem;
+    border-radius: 8px;
+    background: linear-gradient(to bottom, #fff, #f4f0f9);
+}
+
+#city-name { font-family: var(--font-serif); font-size: 2rem; color: var(--ink); }
+.date-text { color: #666; font-style: italic; margin-bottom: 1rem; }
+
+.main-temp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#temperature { font-size: 3rem; font-family: var(--font-serif); color: var(--wedgewood-blue); }
+#weather-icon { width: 80px; height: 80px; }
+.weather-desc { text-transform: capitalize; font-size: 1.2rem; margin-bottom: 1.5rem; }
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #ddd;
+    padding-top: 1rem;
+}
+
+.stat { display: flex; flex-direction: column; }
+.label { font-size: 0.8rem; text-transform: uppercase; color: #888; }
+
+/* Forecast */
+.section-header {
+    text-align: center;
+    font-family: var(--font-script);
+    font-size: 2rem;
+    margin: 2rem 0 1rem 0;
+    color: var(--wisteria);
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: 10px;
+}
+
+.forecast-card {
+    background: white;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.forecast-day { font-weight: bold; font-family: var(--font-serif); font-size: 0.9rem; }
+.forecast-temp { color: var(--wedgewood-blue); font-weight: bold; }
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    font-family: var(--font-script);
+    font-size: 1.2rem;
+    color: #888;
+}
